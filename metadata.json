@@ -1,0 +1,6 @@
+{
+  "name": "Mess Manager",
+  "description": "Offline-first Android mess management app for member deposits, daily attendance, meal charges, fines, duties, expenses, accounting reports, and Excel/PDF/CSV exports in BDT (৳).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
